@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cna3hwbx51ke5"]
 
 [ext_resource type="Script" uid="uid://cgbmq2vinpbmv" path="res://Scripts/Game/main.gd" id="1_6wy2q"]
+[ext_resource type="PackedScene" uid="uid://c8i0ld1x1x0s0" path="res://scenes/Game/player.tscn" id="2_dvtj3"]
 
 [node name="Main" type="Node2D" unique_id=1350458005]
 script = ExtResource("1_6wy2q")
@@ -43,6 +44,10 @@ offset_top = 55.0
 offset_right = 120.0
 offset_bottom = 86.0
 text = "Save and Quit"
+
+[node name="Player" parent="." unique_id=1490819489 instance=ExtResource("2_dvtj3")]
+position = Vector2(548, 210)
+scale = Vector2(5, 5)
 
 [connection signal="pressed" from="UI/PointButton" to="." method="_on_point_button_pressed"]
 [connection signal="pressed" from="UI/PauseMenu/ResumeButton" to="." method="_on_resume_button_pressed"]

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c8i0ld1x1x0s0"]
+
+[ext_resource type="Texture2D" uid="uid://dfnyae3g4nfcp" path="res://assets/characters/Sag_player_vol1.png" id="1_2apsk"]
+[ext_resource type="Script" uid="uid://um4ou7m4pn1d" path="res://scenes/Game/player.gd" id="1_am80l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_am80l"]
+size = Vector2(9.125, 20.5)
+
+[node name="Player" type="CharacterBody2D" unique_id=1490819489]
+script = ExtResource("1_am80l")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1281402250]
+position = Vector2(0, -1)
+texture = ExtResource("1_2apsk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=950254865]
+position = Vector2(-2.5625, -4)
+shape = SubResource("RectangleShape2D_am80l")
