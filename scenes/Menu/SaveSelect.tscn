@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://vw6jw5o3ervh"]
+
+[ext_resource type="Script" uid="uid://u27rhkblctsa" path="res://scenes/Menu/save_select.gd" id="1_78tev"]
+
+[node name="SaveSelect" type="Node2D" unique_id=2130467924]
+script = ExtResource("1_78tev")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2132286748]
+offset_left = 455.0
+offset_top = 89.0
+offset_right = 495.0
+offset_bottom = 129.0
+
+[node name="SaveSlot1Button" type="Button" parent="VBoxContainer" unique_id=332986744]
+layout_mode = 2
+
+[node name="SaveSlot2Button" type="Button" parent="VBoxContainer" unique_id=1733435657]
+layout_mode = 2
+
+[node name="NewSaveButton" type="Button" parent="VBoxContainer" unique_id=587226200]
+layout_mode = 2
+
+[node name="Backbutton" type="Button" parent="VBoxContainer" unique_id=1867685839]
+layout_mode = 2
+
+[connection signal="pressed" from="VBoxContainer/Backbutton" to="." method="_on_backbutton_pressed"]
