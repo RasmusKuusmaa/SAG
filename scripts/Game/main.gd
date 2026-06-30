@@ -1,6 +1,6 @@
 extends Node2D
 
-@onready var score_label = $UI/PointsLabel
+#@onready var score_label = $UI/PointsLabel
 @onready var pause_menu = $UI/PauseMenu
 
 var paused := false
@@ -30,8 +30,8 @@ func _on_point_button_pressed() -> void:
 
 
 func update_ui() -> void:
-	score_label.text = "Points: %d" % GameState.score
-
+	#score_label.text = "Points: %d" % GameState.score
+	pass
 
 func _on_resume_button_pressed() -> void:
 	toggle_pause()
