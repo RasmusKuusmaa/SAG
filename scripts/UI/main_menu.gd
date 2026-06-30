@@ -6,7 +6,7 @@ func _on_play_button_pressed() -> void:
 
 
 func _on_settings_button_pressed() -> void:
-	pass # Replace with function body.
+	get_tree().change_scene_to_file("res://scenes/Menu/SettingsMenu.tscn")
 
 
 func _on_quit_button_pressed() -> void:
