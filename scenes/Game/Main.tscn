@@ -22,4 +22,28 @@ offset_right = 443.0
 offset_bottom = 248.0
 text = "Points: 0"
 
+[node name="PauseMenu" type="Control" parent="UI" unique_id=1368333286]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 333.0
+offset_top = 48.0
+offset_right = 373.0
+offset_bottom = 88.0
+
+[node name="ResumeButton" type="Button" parent="UI/PauseMenu" unique_id=1309987610]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Resume"
+
+[node name="SaveAndQuitButton" type="Button" parent="UI/PauseMenu" unique_id=1850904877]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 55.0
+offset_right = 120.0
+offset_bottom = 86.0
+text = "Save and Quit"
+
 [connection signal="pressed" from="UI/PointButton" to="." method="_on_point_button_pressed"]
+[connection signal="pressed" from="UI/PauseMenu/ResumeButton" to="." method="_on_resume_button_pressed"]
+[connection signal="pressed" from="UI/PauseMenu/SaveAndQuitButton" to="." method="_on_save_and_quit_button_pressed"]
