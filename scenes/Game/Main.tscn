@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cna3hwbx51ke5"]
+
+[ext_resource type="Script" uid="uid://cgbmq2vinpbmv" path="res://Scripts/Game/main.gd" id="1_6wy2q"]
+
+[node name="Main" type="Node2D" unique_id=1350458005]
+script = ExtResource("1_6wy2q")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=567358834]
+
+[node name="PointButton" type="Button" parent="UI" unique_id=368070421]
+offset_left = 309.0
+offset_top = 294.0
+offset_right = 382.0
+offset_bottom = 325.0
+text = "Click Me
+"
+
+[node name="PointsLabel" type="Label" parent="UI" unique_id=719582945]
+offset_left = 403.0
+offset_top = 225.0
+offset_right = 443.0
+offset_bottom = 248.0
+text = "Points: 0"
+
+[connection signal="pressed" from="UI/PointButton" to="." method="_on_point_button_pressed"]
